@@ -2,7 +2,7 @@
   "food": {
     "per_cap": 0.01186581525,
     "security_ratio": 1.0,
-    "variety_index": 0.03637160943
+    "variety_index": 0.03636762326
   },
   "housing": {
     "capacity": 111806.0,
@@ -12,12 +12,12 @@
     "ratio": 1.0473409298248753
   },
   "totals": {
-    "avg_satisfaction": 0.5302851966910572,
+    "avg_satisfaction": 0.5086058813753072,
     "effective_cdr": 0.01009402301,
     "effective_growth_rate": 0.011200000000000002,
     "net_delta_pct": 0.11059769900000019,
     "pop": 117099,
-    "total_births": 4110.0,
+    "total_births": 4056.0,
     "total_deaths": 1182.0
   }
 }

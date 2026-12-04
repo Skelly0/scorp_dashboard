@@ -10844,7 +10844,7 @@
       },
       "resource": null,
       "slots": -1,
-      "staffing": 0.8869736733,
+      "staffing": 0.8874267517,
       "terrain": "Mare Plain",
       "upkeep": {
         "energy": 100.0,
@@ -10865,7 +10865,7 @@
         "energy": 0,
         "food": 0,
         "housing": 180.0,
-        "materials": 532.184204,
+        "materials": 532.456051,
         "ore": 0,
         "water": 0
       }
@@ -11922,7 +11922,7 @@
       },
       "resource": "Iron Deposit",
       "slots": -1,
-      "staffing": 0.7481143741,
+      "staffing": 0.7489144158,
       "terrain": "Mare Plain",
       "upkeep": {
         "energy": 250.0,
@@ -11963,7 +11963,7 @@
       },
       "resource": null,
       "slots": -1,
-      "staffing": 0.7685128576,
+      "staffing": 0.7695322839,
       "terrain": "Mare Plain",
       "upkeep": {
         "energy": 150.0,
@@ -11985,7 +11985,7 @@
         "housing": 3650.0,
         "materials": 0,
         "ore": 0,
-        "water": 273.9795001
+        "water": 274.3362994
       }
     },
     {
@@ -11998,7 +11998,7 @@
       },
       "resource": "Aluminum Deposit",
       "slots": -1,
-      "staffing": 0.729311385,
+      "staffing": 0.730019411,
       "terrain": "Mare Plain",
       "upkeep": {
         "energy": 250.0,
@@ -12020,7 +12020,7 @@
         "food": 0,
         "housing": 180.0,
         "materials": 1.5,
-        "ore": 456.3196156,
+        "ore": 456.7621319,
         "water": 0
       }
     },
@@ -13042,7 +13042,7 @@
       },
       "resource": null,
       "slots": -1,
-      "staffing": 0.7806133776,
+      "staffing": 0.781598595,
       "terrain": "Mare Plain",
       "upkeep": {
         "energy": 400.0,
@@ -13060,7 +13060,7 @@
       "y": 11,
       "yields": {
         "energy": 0,
-        "food": 39.03066888,
+        "food": 39.07992975,
         "housing": 40000.0,
         "materials": 0,
         "ore": 0,
@@ -13077,7 +13077,7 @@
       },
       "resource": null,
       "slots": -1,
-      "staffing": 0.796935245,
+      "staffing": 0.797615913,
       "terrain": "Mare Plain",
       "upkeep": {
         "energy": 400.0,
@@ -13113,7 +13113,7 @@
       },
       "resource": null,
       "slots": -1,
-      "staffing": 0.8205240364,
+      "staffing": 0.8212100056,
       "terrain": "Mare Plain",
       "upkeep": {
         "energy": 200.0,
@@ -13136,11 +13136,11 @@
       "x": 23,
       "y": 11,
       "yields": {
-        "energy": 123.0786055,
-        "food": 61.53930273,
+        "energy": 123.1815008,
+        "food": 61.59075042,
         "housing": 3600.0,
-        "materials": 184.6179082,
-        "ore": 61.53930273,
+        "materials": 184.7722513,
+        "ore": 61.59075042,
         "water": 0
       }
     },
@@ -14238,7 +14238,7 @@
       },
       "resource": "Rare Earths",
       "slots": -1,
-      "staffing": 0.9680121024,
+      "staffing": 0.9691242039,
       "terrain": "Mare Plain",
       "upkeep": {
         "energy": 350.0,
@@ -14258,7 +14258,7 @@
         "energy": 0,
         "food": 0,
         "housing": 180.0,
-        "materials": 873.2108922,
+        "materials": 874.2117835,
         "ore": 0,
         "water": 0
       }
@@ -14273,7 +14273,7 @@
       },
       "resource": null,
       "slots": 3,
-      "staffing": 0.9936754991,
+      "staffing": 0.9943308447,
       "terrain": "Lava Tube",
       "upkeep": {
         "energy": 100.0,
@@ -14291,7 +14291,7 @@
       "y": 12,
       "yields": {
         "energy": 0,
-        "food": 626.0155645,
+        "food": 626.4284321,
         "housing": 416.0,
         "materials": 0.25,
         "ore": 0.5,
@@ -14308,7 +14308,7 @@
       },
       "resource": null,
       "slots": -1,
-      "staffing": 0.6868310146,
+      "staffing": 0.6880148646,
       "terrain": "Mare Plain",
       "upkeep": {
         "energy": 25.0,
@@ -14326,7 +14326,7 @@
       "x": 24,
       "y": 12,
       "yields": {
-        "energy": 3090.739566,
+        "energy": 3096.066891,
         "food": 0,
         "housing": 180.0,
         "materials": 0,
@@ -15324,7 +15324,7 @@
       },
       "resource": null,
       "slots": 3,
-      "staffing": 0.8783164549,
+      "staffing": 0.8788522118,
       "terrain": "Lava Tube",
       "upkeep": {
         "energy": 180.0,
@@ -15344,7 +15344,7 @@
         "energy": 0,
         "food": 0,
         "housing": 380.0,
-        "materials": 1054.229746,
+        "materials": 1054.872654,
         "ore": 0.5,
         "water": 0
       }
@@ -15428,7 +15428,7 @@
       },
       "resource": null,
       "slots": -1,
-      "staffing": 0.790558361,
+      "staffing": 0.7910752532,
       "terrain": "Mare Plain",
       "upkeep": {
         "energy": 180.0,
@@ -16480,7 +16480,7 @@
       },
       "resource": null,
       "slots": -1,
-      "staffing": 0.540558361,
+      "staffing": 0.5410752532,
       "terrain": "Mare Plain",
       "upkeep": {
         "energy": 180.0,
@@ -16516,7 +16516,7 @@
       },
       "resource": "Water Ice",
       "slots": 3,
-      "staffing": 0.6685128576,
+      "staffing": 0.6695322839,
       "terrain": "Lava Tube",
       "upkeep": {
         "energy": 150.0,
@@ -16538,7 +16538,7 @@
         "housing": 3800.0,
         "materials": 0.25,
         "ore": 0.5,
-        "water": 258.9795001
+        "water": 259.3362994
       }
     },
     {
@@ -17593,7 +17593,7 @@
       },
       "resource": null,
       "slots": -1,
-      "staffing": 0.7205240364,
+      "staffing": 0.7212100056,
       "terrain": "Mare Plain",
       "upkeep": {
         "energy": 200.0,
@@ -17616,11 +17616,11 @@
       "x": 19,
       "y": 15,
       "yields": {
-        "energy": 108.0786055,
-        "food": 54.03930273,
+        "energy": 108.1815008,
+        "food": 54.09075042,
         "housing": 3600.0,
-        "materials": 162.1179082,
-        "ore": 54.03930273,
+        "materials": 162.2722513,
+        "ore": 54.09075042,
         "water": 0
       }
     },
@@ -17634,7 +17634,7 @@
       },
       "resource": "Heavy Metals",
       "slots": 3,
-      "staffing": 0.629311385,
+      "staffing": 0.630019411,
       "terrain": "Lava Tube",
       "upkeep": {
         "energy": 250.0,
@@ -17656,7 +17656,7 @@
         "food": 0,
         "housing": 380.0,
         "materials": 0.5,
-        "ore": 394.8196156,
+        "ore": 395.2621319,
         "water": 0
       }
     },
@@ -18740,7 +18740,7 @@
       },
       "resource": null,
       "slots": -1,
-      "staffing": 0.9271636898,
+      "staffing": 0.9276994467,
       "terrain": "Mare Plain",
       "upkeep": {
         "energy": 300.0,
@@ -18759,7 +18759,7 @@
       "y": 16,
       "yields": {
         "energy": 0,
-        "food": 347.6863837,
+        "food": 347.8872925,
         "housing": 180.0,
         "materials": 0,
         "ore": 0,
@@ -19853,7 +19853,7 @@
       },
       "resource": null,
       "slots": 0,
-      "staffing": 0.9685128576,
+      "staffing": 0.9695322839,
       "terrain": "Crater Rim",
       "upkeep": {
         "energy": 150.0,
@@ -19875,7 +19875,7 @@
         "housing": 3650.0,
         "materials": 0.25,
         "ore": 0.5,
-        "water": 343.9795001
+        "water": 344.3362994
       }
     },
     {
