@@ -31,7 +31,7 @@
         ]
       },
       "approach": "Centrist",
-      "approval": 0.7303644769,
+      "approval": 0.7397523524,
       "derived_influence": 0.136611354,
       "effective_worldview": {
         "authority": 4.420270763,
@@ -46,7 +46,7 @@
       "name": "Administration",
       "sub_factions": [
         {
-          "approval": 0.6865388987,
+          "approval": 0.6959267742,
           "effective_worldview": {
             "authority": 4.745,
             "corporate": 3.495,
@@ -62,7 +62,7 @@
           "national_share": 0.070728059
         },
         {
-          "approval": 0.7741900551,
+          "approval": 0.7835779306,
           "effective_worldview": {
             "authority": 5.445,
             "corporate": 4.895,
@@ -108,7 +108,7 @@
         ]
       },
       "approach": "Communal",
-      "approval": 0.5107057461,
+      "approval": 0.5200936809,
       "derived_influence": 0.1981356793,
       "effective_worldview": {
         "authority": 4.082368271,
@@ -123,7 +123,7 @@
       "name": "Proletariat",
       "sub_factions": [
         {
-          "approval": 0.501969152,
+          "approval": 0.5113570868,
           "effective_worldview": {
             "authority": 4.595,
             "corporate": 6.045,
@@ -139,7 +139,7 @@
           "national_share": 0.06154869975
         },
         {
-          "approval": 0.4710291792,
+          "approval": 0.480417114,
           "effective_worldview": {
             "authority": 4.045,
             "corporate": 6.045,
@@ -155,7 +155,7 @@
           "national_share": 0.06154869975
         },
         {
-          "approval": 0.5591189071,
+          "approval": 0.5685068419,
           "effective_worldview": {
             "authority": 4.595,
             "corporate": 6.045,
@@ -201,7 +201,7 @@
         ]
       },
       "approach": "Centrist",
-      "approval": 0.4985976872,
+      "approval": 0.507985622,
       "derived_influence": 0.2234553853,
       "effective_worldview": {
         "authority": 3.975139381,
@@ -216,7 +216,7 @@
       "name": "White Collar",
       "sub_factions": [
         {
-          "approval": 0.3646520409,
+          "approval": 0.3740399757,
           "effective_worldview": {
             "authority": 3.895,
             "corporate": 4.745,
@@ -232,7 +232,7 @@
           "national_share": 0.0694139918
         },
         {
-          "approval": 0.4295312246,
+          "approval": 0.4389191594,
           "effective_worldview": {
             "authority": 4.045,
             "corporate": 4.745,
@@ -248,7 +248,7 @@
           "national_share": 0.0694139918
         },
         {
-          "approval": 0.701609796,
+          "approval": 0.7109977308,
           "effective_worldview": {
             "authority": 4.045,
             "corporate": 4.745,
@@ -295,7 +295,7 @@
         ]
       },
       "approach": "Secular",
-      "approval": 0.6494755165,
+      "approval": 0.658863392,
       "derived_influence": 0.1525455816,
       "effective_worldview": {
         "authority": 4.337697636,
@@ -310,7 +310,7 @@
       "name": "Research",
       "sub_factions": [
         {
-          "approval": 0.6037668838,
+          "approval": 0.6131547593,
           "effective_worldview": {
             "authority": 4.045,
             "corporate": 3.495,
@@ -326,7 +326,7 @@
           "national_share": 0.07897771733
         },
         {
-          "approval": 0.6951841491,
+          "approval": 0.7045720246,
           "effective_worldview": {
             "authority": 5.445,
             "corporate": 2.095,
@@ -374,7 +374,7 @@
         ]
       },
       "approach": "Religious",
-      "approval": 0.9090931734,
+      "approval": 0.9166117459,
       "derived_influence": 0.136646674,
       "effective_worldview": {
         "authority": 3.150623245,
@@ -389,7 +389,7 @@
       "name": "Congregations",
       "sub_factions": [
         {
-          "approval": 0.8987045334,
+          "approval": 0.9094453513,
           "effective_worldview": {
             "authority": 3.445,
             "corporate": 4.345,
@@ -421,7 +421,7 @@
           "national_share": 0.04244780719
         },
         {
-          "approval": 0.7987045334,
+          "approval": 0.8094453513,
           "effective_worldview": {
             "authority": 1.345,
             "corporate": 2.945,
@@ -446,7 +446,7 @@
         "unlocked_list": []
       },
       "approach": "Expansionist",
-      "approval": 0.4923228184,
+      "approval": 0.5017106445,
       "derived_influence": 0.1605151958,
       "effective_worldview": {
         "authority": 4.569576262,
@@ -461,7 +461,7 @@
       "name": "Outcast Dissidents",
       "sub_factions": [
         {
-          "approval": 0.7274427368,
+          "approval": 0.7368305629,
           "effective_worldview": {
             "authority": 4.045,
             "corporate": 5.445,
@@ -477,7 +477,7 @@
           "national_share": 0.0166207682
         },
         {
-          "approval": 0.446300696,
+          "approval": 0.4556885221,
           "effective_worldview": {
             "authority": 3.945,
             "corporate": 1.045,
@@ -493,7 +493,7 @@
           "national_share": 0.08310384102
         },
         {
-          "approval": 0.4910704919,
+          "approval": 0.500458318,
           "effective_worldview": {
             "authority": 6.145,
             "corporate": 6.145,

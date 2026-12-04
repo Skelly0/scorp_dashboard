@@ -26,9 +26,9 @@
       "name": "A Return to Normalcy?"
     }
   ],
-  "crisis_factor": 0.1471969996,
+  "crisis_factor": 0.09945031158,
   "demographics": {
-    "avg_satisfaction": 0.5086058813753072,
+    "avg_satisfaction": 0.5302851555988574,
     "base_growth_rate": 0.035,
     "effective_cdr": 0.01009402301,
     "effective_growth_rate": 0.011200000000000002,
@@ -36,10 +36,10 @@
     "housing_util": 1.0473409298248753,
     "net_delta_pct": 0.11059769900000019,
     "sat_elasticity": 0.32,
-    "total_births": 4056.0,
+    "total_births": 4110.0,
     "total_deaths": 1182.0
   },
-  "gov_approval": 0.6098837196,
+  "gov_approval": 0.6190142054,
   "overton": {
     "authority": 5.5,
     "corporate": 6.5,
@@ -51,66 +51,66 @@
   "population_total": 117099,
   "resources": [
     {
-      "current": null,
-      "delta": 76.71275805,
-      "income": 1466.187858,
+      "current": 676.2471879,
+      "delta": 115.9468253,
+      "income": 1505.421925,
       "name": "Food",
       "upkeep": 1389.4751
     },
     {
-      "current": null,
-      "delta": 2044.413491,
-      "income": 2813.584991,
+      "current": 4242.332934,
+      "delta": 2192.189158,
+      "income": 2961.360658,
       "name": "Materials",
       "upkeep": 769.1714999999999
     },
     {
-      "current": null,
-      "delta": 304.7682646,
-      "income": 975.7057646,
+      "current": 1325.700251,
+      "delta": 328.7803367,
+      "income": 999.7178367,
       "name": "Ore",
       "upkeep": 670.9375
     },
     {
-      "current": null,
-      "delta": 1637.010324,
-      "income": 6554.477511,
+      "current": 6607.937337,
+      "delta": 1631.477208,
+      "income": 6548.944396,
       "name": "Energy",
       "upkeep": 4917.4671875
     },
     {
-      "current": null,
+      "current": 111806.0,
       "delta": -5293.0,
       "income": 111806.0,
       "name": "Housing",
       "upkeep": 117099.0
     },
     {
-      "current": null,
-      "delta": 187379.4727,
-      "income": 255609.6602,
+      "current": 92802.07085,
+      "delta": 187366.272,
+      "income": 255596.4595,
       "name": "Money",
       "upkeep": 68230.1875
     },
     {
-      "current": null,
+      "current": 0.0,
       "delta": 0.0,
       "income": 0,
       "name": "Helium-3",
       "upkeep": 0
     },
     {
-      "current": null,
-      "delta": 193.2616981,
-      "income": 878.0088981,
+      "current": 1184.744021,
+      "delta": 192.1913004,
+      "income": 876.9385004,
       "name": "Water",
       "upkeep": 684.7472
     }
   ],
-  "stability": 0.705826042,
+  "stability": 0.7261531402,
   "treasury": {
-    "delta": 187379.4727,
-    "money": null
+    "delta": 187366.272,
+    "money": 218645.0326
   },
-  "year": null
+  "year": 2083
 }

@@ -8,7 +8,7 @@
         "total": 0.0,
         "welfare": 0.0
       },
-      "births_per_turn": 223.0,
+      "births_per_turn": 226.0,
       "consumption": {
         "energy": {
           "per_cap": 0.025,
@@ -36,10 +36,10 @@
       },
       "mobility_in": 8.0,
       "mobility_out": 0.0,
-      "mortality_rate": 0.007800188883,
+      "mortality_rate": 0.007800173049,
       "name": "Bureaucrats",
       "pop": 6283,
-      "satisfaction": 0.6036013892,
+      "satisfaction": 0.6263223544,
       "satisfaction_breakdown": {
         "employment": 0.8771555264,
         "entertainment": 0.754390836,
@@ -47,9 +47,9 @@
         "food": 1.0,
         "housing": 0.9602230591,
         "ownership": 0.3933333333,
-        "safety": 0.7613729699,
+        "safety": 0.7760978422,
         "services": 0.737681507,
-        "situations": 0.8528036494,
+        "situations": 0.9005496671,
         "tax": 0.826,
         "wages": 0.6
       },
@@ -59,7 +59,7 @@
         "abject_poverty": 0.0,
         "literacy": 0.6065633686,
         "organisation": 0.5426253474,
-        "radicalisation": 0.01467479495,
+        "radicalisation": 0.009661463083,
         "vote_share": 0.06690190296,
         "votes_total": 3811.0
       },
@@ -112,10 +112,10 @@
       },
       "mobility_in": 0.0,
       "mobility_out": 0.0,
-      "mortality_rate": 0.009593735031,
+      "mortality_rate": 0.009593715556,
       "name": "Capitalists",
       "pop": 0,
-      "satisfaction": 0.2229463076,
+      "satisfaction": 0.2436489931,
       "satisfaction_breakdown": {
         "employment": 0.0,
         "entertainment": 0.3230182869,
@@ -123,9 +123,9 @@
         "food": 0.0,
         "housing": 0.9683592516,
         "ownership": 0.4,
-        "safety": 0.7233504285,
+        "safety": 0.7377003195,
         "services": 0.2540324465,
-        "situations": 0.8675232844,
+        "situations": 0.9104947004,
         "tax": 1.0,
         "wages": 0.1666666667
       },
@@ -135,7 +135,7 @@
         "abject_poverty": 1.0,
         "literacy": 0.6727827163,
         "organisation": 0.3571130865,
-        "radicalisation": 0.6983626807,
+        "radicalisation": 0.6933493489,
         "vote_share": 0.0,
         "votes_total": 0.0
       },
@@ -160,7 +160,7 @@
         "total": 0.0,
         "welfare": 0.0
       },
-      "births_per_turn": 305.0,
+      "births_per_turn": 309.0,
       "consumption": {
         "energy": {
           "per_cap": 0.025,
@@ -186,22 +186,22 @@
         "total_gross": 197110.0,
         "wealth_tax_per_cap": 0.184
       },
-      "mobility_in": 9.0,
+      "mobility_in": 10.0,
       "mobility_out": 0.0,
-      "mortality_rate": 0.009016224109,
+      "mortality_rate": 0.009016205806,
       "name": "Engineers",
       "pop": 8570,
-      "satisfaction": 0.6122208591,
+      "satisfaction": 0.632601432,
       "satisfaction_breakdown": {
-        "employment": 0.9470878835,
+        "employment": 0.9409713252,
         "entertainment": 0.7031087847,
         "faith": 0.5,
         "food": 1.0,
         "housing": 0.957510995,
         "ownership": 0.4,
-        "safety": 0.7613729699,
+        "safety": 0.7760978422,
         "services": 0.9162735557,
-        "situations": 0.8528036494,
+        "situations": 0.9005496671,
         "tax": 0.892,
         "wages": 0.5
       },
@@ -221,8 +221,8 @@
         "total": 788440.0
       },
       "workforce": {
-        "demand": 7692.0,
-        "fill_ratio": 0.9470878835,
+        "demand": 7742.0,
+        "fill_ratio": 0.9409713252,
         "supply": 7285.0,
         "unemployment": 0.0,
         "weekly_hours_worked": 40.0
@@ -236,7 +236,7 @@
         "total": 0.0,
         "welfare": 0.0
       },
-      "births_per_turn": 459.0,
+      "births_per_turn": 465.0,
       "consumption": {
         "energy": {
           "per_cap": 0.025,
@@ -264,10 +264,10 @@
       },
       "mobility_in": 33.0,
       "mobility_out": 0.0,
-      "mortality_rate": 0.008486765604,
+      "mortality_rate": 0.008486748376,
       "name": "Scientists",
       "pop": 12861,
-      "satisfaction": 0.6192077113,
+      "satisfaction": 0.6403444036,
       "satisfaction_breakdown": {
         "employment": 0.876396928,
         "entertainment": 0.7305813121,
@@ -275,9 +275,9 @@
         "food": 1.0,
         "housing": 0.9547989308,
         "ownership": 0.4,
-        "safety": 0.7613729699,
+        "safety": 0.7760978422,
         "services": 0.9036313688,
-        "situations": 0.8528036494,
+        "situations": 0.9005496671,
         "tax": 0.9028,
         "wages": 0.5
       },
@@ -312,7 +312,7 @@
         "total": 0.0,
         "welfare": 0.0
       },
-      "births_per_turn": 182.0,
+      "births_per_turn": 185.0,
       "consumption": {
         "energy": {
           "per_cap": 0.02,
@@ -340,10 +340,10 @@
       },
       "mobility_in": 3.0,
       "mobility_out": 0.0,
-      "mortality_rate": 0.008182139654,
+      "mortality_rate": 0.008182123045,
       "name": "Security",
       "pop": 5007,
-      "satisfaction": 0.6979509863,
+      "satisfaction": 0.7155669253,
       "satisfaction_breakdown": {
         "employment": 0.9672727273,
         "entertainment": 0.7800318616,
@@ -351,9 +351,9 @@
         "food": 1.0,
         "housing": 0.9493748025,
         "ownership": 0.4,
-        "safety": 0.2876092966,
+        "safety": 0.2930114651,
         "services": 0.9861953824,
-        "situations": 0.9411214598,
+        "situations": 0.9602198669,
         "tax": 0.892,
         "wages": 0.6375
       },
@@ -363,7 +363,7 @@
         "abject_poverty": 0.0,
         "literacy": 0.4741246731,
         "organisation": 0.5296498693,
-        "radicalisation": 0.03206738743,
+        "radicalisation": 0.02705405556,
         "vote_share": 0.04167544414,
         "votes_total": 2374.0
       },
@@ -416,10 +416,10 @@
       },
       "mobility_in": 0.0,
       "mobility_out": 0.0,
-      "mortality_rate": 0.01049488137,
+      "mortality_rate": 0.01049486006,
       "name": "Proprietors",
       "pop": 0,
-      "satisfaction": 0.3776418276,
+      "satisfaction": 0.3981534918,
       "satisfaction_breakdown": {
         "employment": 0.0,
         "entertainment": 0.4210575026,
@@ -427,9 +427,9 @@
         "food": 0.0,
         "housing": 0.9629351233,
         "ownership": 0.4,
-        "safety": 0.7233504285,
+        "safety": 0.7377003195,
         "services": 0.5558823867,
-        "situations": 0.8675232844,
+        "situations": 0.9104947004,
         "tax": 1.0,
         "wages": 0.2428571429
       },
@@ -439,7 +439,7 @@
         "abject_poverty": 1.0,
         "literacy": 0.5403440209,
         "organisation": 0.2641376083,
-        "radicalisation": 0.7263414282,
+        "radicalisation": 0.7213280963,
         "vote_share": 0.0,
         "votes_total": 0.0
       },
@@ -464,7 +464,7 @@
         "total": 0.0,
         "welfare": 0.0
       },
-      "births_per_turn": 152.0,
+      "births_per_turn": 154.0,
       "consumption": {
         "energy": {
           "per_cap": 0.025,
@@ -492,10 +492,10 @@
       },
       "mobility_in": 9.0,
       "mobility_out": 0.0,
-      "mortality_rate": 0.007137844086,
+      "mortality_rate": 0.007137829596,
       "name": "Managerial",
       "pop": 4281,
-      "satisfaction": 0.593627887,
+      "satisfaction": 0.614550062,
       "satisfaction_breakdown": {
         "employment": 0.893006135,
         "entertainment": 0.7275136562,
@@ -503,9 +503,9 @@
         "food": 1.0,
         "housing": 0.9656471874,
         "ownership": 0.4,
-        "safety": 0.7613729699,
+        "safety": 0.7760978422,
         "services": 1.0,
-        "situations": 0.8528036494,
+        "situations": 0.9005496671,
         "tax": 0.8704,
         "wages": 0.5
       },
@@ -540,7 +540,7 @@
         "total": 0.0,
         "welfare": 0.0
       },
-      "births_per_turn": 309.0,
+      "births_per_turn": 313.0,
       "consumption": {
         "energy": {
           "per_cap": 0.02,
@@ -568,10 +568,10 @@
       },
       "mobility_in": 0.0,
       "mobility_out": 135.0,
-      "mortality_rate": 0.007889196095,
+      "mortality_rate": 0.00788918008,
       "name": "Botanists",
       "pop": 8731,
-      "satisfaction": 0.5857821598,
+      "satisfaction": 0.6077949876,
       "satisfaction_breakdown": {
         "employment": 0.7339088995,
         "entertainment": 0.7031087847,
@@ -579,9 +579,9 @@
         "food": 1.0,
         "housing": 0.9520868667,
         "ownership": 0.4,
-        "safety": 0.8258640916,
+        "safety": 0.8417261021,
         "services": 0.8904301359,
-        "situations": 0.8380840143,
+        "situations": 0.8906046339,
         "tax": 0.9028,
         "wages": 0.5
       },
@@ -616,7 +616,7 @@
         "total": 0.0,
         "welfare": 0.0
       },
-      "births_per_turn": 876.0,
+      "births_per_turn": 887.0,
       "consumption": {
         "energy": {
           "per_cap": 0.015,
@@ -644,10 +644,10 @@
       },
       "mobility_in": 34.0,
       "mobility_out": 0.0,
-      "mortality_rate": 0.01182942247,
+      "mortality_rate": 0.01182939846,
       "name": "Industrial Workers",
       "pop": 25861,
-      "satisfaction": 0.4262640993,
+      "satisfaction": 0.448487337,
       "satisfaction_breakdown": {
         "employment": 0.8723015873,
         "entertainment": 0.5877241693,
@@ -655,9 +655,9 @@
         "food": 1.0,
         "housing": 0.9466627384,
         "ownership": 0.4,
-        "safety": 0.9009426454,
+        "safety": 0.9182466568,
         "services": 0.9206422225,
-        "situations": 0.8233643793,
+        "situations": 0.8806596006,
         "tax": 0.952,
         "wages": 0.5
       },
@@ -667,7 +667,7 @@
         "abject_poverty": 0.0,
         "literacy": 0.4079053254,
         "organisation": 0.4631621302,
-        "radicalisation": 0.1531516792,
+        "radicalisation": 0.1481383473,
         "vote_share": 0.1851871357,
         "votes_total": 10549.0
       },
@@ -692,7 +692,7 @@
         "total": 0.0,
         "welfare": 0.0
       },
-      "births_per_turn": 736.0,
+      "births_per_turn": 746.0,
       "consumption": {
         "energy": {
           "per_cap": 0.015,
@@ -720,10 +720,10 @@
       },
       "mobility_in": 5.0,
       "mobility_out": 0.0,
-      "mortality_rate": 0.01267438122,
+      "mortality_rate": 0.01267435549,
       "name": "Extraction Workers",
       "pop": 21658,
-      "satisfaction": 0.4381011161,
+      "satisfaction": 0.4603621988,
       "satisfaction_breakdown": {
         "employment": 0.974021164,
         "entertainment": 0.5877241693,
@@ -731,9 +731,9 @@
         "food": 1.0,
         "housing": 0.9466627384,
         "ownership": 0.4,
-        "safety": 0.9136475639,
+        "safety": 0.9313174107,
         "services": 0.9206422225,
-        "situations": 0.8233643793,
+        "situations": 0.8806596006,
         "tax": 0.952,
         "wages": 0.5
       },
@@ -743,7 +743,7 @@
         "abject_poverty": 0.0,
         "literacy": 0.4079053254,
         "organisation": 0.4631621302,
-        "radicalisation": 0.04103130879,
+        "radicalisation": 0.03601797693,
         "vote_share": 0.1550804017,
         "votes_total": 8834.0
       },
@@ -768,7 +768,7 @@
         "total": 0.0,
         "welfare": 0.0
       },
-      "births_per_turn": 814.0,
+      "births_per_turn": 825.0,
       "consumption": {
         "energy": {
           "per_cap": 0.015,
@@ -794,12 +794,12 @@
         "total_gross": 381552.0,
         "wealth_tax_per_cap": 0.0
       },
-      "mobility_in": 33.0,
+      "mobility_in": 32.0,
       "mobility_out": 0.0,
-      "mortality_rate": 0.009441642532,
+      "mortality_rate": 0.009441623365,
       "name": "Service Workers",
       "pop": 23847,
-      "satisfaction": 0.4567456696,
+      "satisfaction": 0.4786584671,
       "satisfaction_breakdown": {
         "employment": 0.8690246517,
         "entertainment": 0.5877241693,
@@ -807,9 +807,9 @@
         "food": 1.0,
         "housing": 0.9466627384,
         "ownership": 0.4,
-        "safety": 0.9136475639,
+        "safety": 0.9313174107,
         "services": 0.9206422225,
-        "situations": 0.8233643793,
+        "situations": 0.8806596006,
         "tax": 0.952,
         "wages": 0.5
       },
@@ -819,7 +819,7 @@
         "abject_poverty": 0.0,
         "literacy": 0.3747956515,
         "organisation": 0.4499182606,
-        "radicalisation": 0.02350299943,
+        "radicalisation": 0.01848966757,
         "vote_share": 0.1569061161,
         "votes_total": 8938.0
       },

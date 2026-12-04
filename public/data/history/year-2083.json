@@ -1,8 +1,8 @@
 {
-  "avg_satisfaction": 0.5302851966910572,
-  "crisis_factor": 0.09945029811,
+  "avg_satisfaction": 0.5302851555988574,
+  "crisis_factor": 0.09945031158,
   "effective_cdr": 0.01009402301,
-  "gov_approval": 0.6190143821,
+  "gov_approval": 0.6190142054,
   "housing_util": 1.0473409298248753,
   "net_delta_pct": 0.11059769900000019,
   "overton": {
@@ -72,8 +72,8 @@
       "upkeep": 684.7472
     }
   ],
-  "stability": 0.7261534672,
-  "synced_at": "2026-12-03T12:55:22Z",
+  "stability": 0.7261531402,
+  "synced_at": "2026-12-04T17:03:14Z",
   "total_deaths": 1182.0,
   "treasury": {
     "delta": 187366.272,
