@@ -216,7 +216,7 @@
       "name": "White Collar",
       "sub_factions": [
         {
-          "approval": 0.3740400463,
+          "approval": 0.3740400464,
           "effective_worldview": {
             "authority": 3.895,
             "corporate": 4.745,
@@ -248,7 +248,7 @@
           "national_share": 0.0694139918
         },
         {
-          "approval": 0.7109978014,
+          "approval": 0.7109978015,
           "effective_worldview": {
             "authority": 4.045,
             "corporate": 4.745,
@@ -374,7 +374,7 @@
         ]
       },
       "approach": "Religious",
-      "approval": 0.9166118141,
+      "approval": 0.9166118142,
       "derived_influence": 0.136646674,
       "effective_worldview": {
         "authority": 3.150623245,
